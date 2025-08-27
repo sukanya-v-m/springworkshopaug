@@ -1,0 +1,5 @@
+employee.empName=Ram
+employee.empId=10
+
+employee.address.city=Bengaluru
+employee.address.state=Karnataka

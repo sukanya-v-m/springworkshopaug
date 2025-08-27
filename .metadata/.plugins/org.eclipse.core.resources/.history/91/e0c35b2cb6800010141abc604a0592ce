@@ -1,0 +1,7 @@
+package com.workshop.constr;
+
+public class Student {
+	private String studentName;
+	private String city;
+
+}
